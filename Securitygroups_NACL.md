@@ -7,3 +7,10 @@ The default security groups allows all outbound traffic <u><b>except port 25</b>
 </p>
 <h2>NACL</h2>
 <b>Network access control List supports both Deny and allow. So you can deny certain IP addressed or allow certain, unlike security groups that just allows.</b>
+<u>
+How They Work Together (Layered Defense)
+
+Think of a NACL as the neighborhood gate around an entire subnet, and a Security Group as the locked front door on a specific house (your EC2 instance) inside that neighborhood:
+1. At the Subnet Gate (Default NACL): Traffic arrives at the subnet. Because the default NACL allows all inbound traffic, the gate swings open and lets the traffic enter the subnet.
+2. At the Instance Door (Default Security Group): The traffic reaches your EC2 instance. Because the default Security Group has no inbound allow rules (other than from the same security group), it implicitly blocks external traffic at the instance level.
+</u>
