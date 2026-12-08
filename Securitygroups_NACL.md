@@ -1,0 +1,5 @@
+<h2>Traffic</h2>
+AWS security groups control the inbound and outbound traffic.
+<img width="1290" height="807" alt="image" src="https://github.com/user-attachments/assets/debf83b9-5cdc-444c-83c2-39b8a3652b11" />
+The default security groups allows all outbound traffic <u><b>except port 25</b>- because it's a mailing service</u>
+<u>Only resource associated with the same security groups are allowed in inbound</u>
